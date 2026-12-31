@@ -1,0 +1,55 @@
+
+*{box-sizing:border-box}
+:root{--navy:#080d20;--gold:#e6c98d;--pale:#f4e8ce}
+html,body{margin:0;min-height:100%;background:var(--navy);color:var(--pale);font-family:"DM Sans",sans-serif}
+body{min-height:100svh;overflow-x:hidden;background:radial-gradient(ellipse at 50% 38%,#18213b,#0b1228 45%,#060a17)}
+#fireworks{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.stars{position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(1px 1px at 12% 20%,#fff 99%,transparent),radial-gradient(1px 1px at 70% 14%,#fff 99%,transparent),radial-gradient(1.5px 1.5px at 86% 64%,#e6c98d 99%,transparent),radial-gradient(1px 1px at 34% 78%,#fff 99%,transparent);background-size:280px 260px;animation:twinkle 5s infinite alternate}
+main{position:relative;z-index:2;min-height:100svh;display:grid;place-items:center;padding:30px 18px}
+.screen{display:none;width:min(680px,100%);min-height:80svh;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:36px 12px;animation:appear .8s}
+.screen.active{display:flex}
+.eyebrow{font-size:10px;letter-spacing:3px;color:var(--gold);margin-bottom:22px}
+.hero-title,.section-title,.final-title,.balloon-message h2{font-family:"Cormorant Garamond",serif;font-weight:400;line-height:.98}
+.hero-title{font-size:clamp(52px,11vw,88px);margin:0;color:#fff}
+em{color:var(--gold)}
+.intro,.final-copy{color:#c2c2ce;line-height:1.8;font-size:14px;max-width:440px}
+.spark{width:74px;height:74px;border:1px solid #e6c98d88;border-radius:50%;background:radial-gradient(circle,#ffe9b5 0 4%,#d4a957 9%,#e6c98d22 25%,transparent 68%);box-shadow:0 0 30px #d6ad5c66;margin:42px 0 16px;cursor:pointer;animation:pulse 2s infinite}
+.spark span{display:block;width:5px;height:5px;background:#fff;border-radius:50%;margin:auto;box-shadow:0 0 18px 8px #e8c77d}
+.hint{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#9698a9;margin:12px 0 24px}
+.year-reveal{font-family:"Cormorant Garamond",serif;font-size:clamp(25px,6vw,42px);letter-spacing:4px;color:#fff;opacity:0;transform:translateY(10px);transition:.8s;margin:18px 0}
+.year-reveal.show{opacity:1;transform:none}
+.year-reveal strong{display:block;font-size:1.65em;color:var(--gold);letter-spacing:8px}
+.gold-button{border:1px solid #d7b978;background:linear-gradient(135deg,#f0d9a6,#c59b51);color:#151525;padding:13px 25px;border-radius:2px;font:600 11px "DM Sans",sans-serif;letter-spacing:1.3px;text-transform:uppercase;cursor:pointer;margin-top:24px;transition:.2s}
+.gold-button:hover{transform:translateY(-2px)}
+.hidden{display:none!important}
+.section-title{font-size:clamp(42px,9vw,64px);margin:0 0 30px}
+.envelope-wrap{position:relative;width:210px;height:145px;border:0;background:transparent;cursor:pointer;margin:12px 0;perspective:600px}
+.envelope-back{position:absolute;inset:0;background:#b88d4b;border-radius:4px}
+.letter-paper{position:absolute;left:14px;right:14px;top:8px;height:125px;background:#f2e7d1;color:#5b4a31;display:flex;justify-content:center;padding-top:20px;font:italic 16px "Cormorant Garamond",serif;transition:transform .8s;z-index:1}
+.envelope-front{position:absolute;inset:0;background:linear-gradient(145deg,#d9b879,#a8793c);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);z-index:2}
+.envelope-flap{position:absolute;inset:0;background:#e0c18a;clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .7s;z-index:3}
+.envelope-wrap.open .envelope-flap{transform:rotateX(180deg)}
+.envelope-wrap.open .letter-paper{transform:translateY(-78px)}
+.letter{max-width:560px;text-align:left;background:#f3ead8;color:#3b3440;padding:25px;border-radius:3px;font:16px/1.65 "Cormorant Garamond",serif;animation:appear .7s}
+.letter p{margin:0 0 12px}
+.letter .signoff{margin-top:18px}
+.signoff strong{font-size:20px;color:#8a6635}
+.balloon-stage{height:245px;display:grid;place-items:center}
+.balloon{width:100px;height:130px;border:0;border-radius:52% 48% 48% 52%/58% 58% 42% 42%;background:radial-gradient(ellipse at 30% 24%,#fff0c5,#e9c77e 17%,#bb8c43 58%,#765027);box-shadow:inset -12px -10px 20px #4b2c2444,0 0 45px #d8b46c33;position:relative;cursor:pointer;animation:float 3.4s infinite}
+.balloon:after{content:"";position:absolute;bottom:-8px;left:46px;border-left:5px solid transparent;border-right:5px solid transparent;border-top:10px solid #b88a45}
+.balloon:before{content:"";position:absolute;left:50%;top:125px;height:70px;border-left:1px solid #d8c69b88}
+.balloon-message h2{font-size:clamp(44px,9vw,66px);margin:0 0 12px}
+.balloon-message p{max-width:410px;color:#c5c4cf;font-size:14px;line-height:1.8}
+.final-firework{font-size:50px;color:var(--gold);text-shadow:0 0 30px #e6c98d;animation:rotate 8s linear infinite;margin-bottom:18px}
+.final-title{font-size:clamp(55px,12vw,88px);margin:0 0 20px}
+.final-copy{margin:auto}
+.final-bangla{font-family:"Cormorant Garamond",serif;font-size:19px;line-height:1.6;color:#e5d4b2;max-width:460px;margin:20px auto}
+.signature{font-family:"Cormorant Garamond",serif;font-size:18px;line-height:1.5;color:#c9c3b7;margin:20px}
+.signature strong{font-size:28px;color:var(--gold)}
+.footer-note{font-size:10px;letter-spacing:1px;color:#777d91;margin-top:38px}
+@keyframes appear{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes pulse{50%{transform:scale(1.09);box-shadow:0 0 42px #d6ad5c88}}
+@keyframes float{50%{transform:translateY(-18px) rotate(3deg)}}
+@keyframes twinkle{to{opacity:.85}}
+@keyframes rotate{to{transform:rotate(360deg)}}
+@media(max-width:480px){main{padding:18px 14px}.screen{min-height:84svh;padding:26px 4px}.letter{font-size:15px;padding:20px}.eyebrow{letter-spacing:2px}}

@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d20">
+  <meta name="author" content="Mahim">
+  <title>A Moment Beyond Midnight | 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Created by Mahim | 2027 -->
+  <canvas id="fireworks"></canvas>
+  <div class="stars"></div>
+  <main>
+    <section class="screen active" id="screen1">
+      <div class="eyebrow">A LITTLE MOMENT, JUST FOR YOU</div>
+      <h1 class="hero-title">A Moment Beyond<br><em>Midnight</em></h1>
+      <p class="intro">Some moments deserve to be welcomed slowly.</p>
+      <button class="spark" id="spark" aria-label="Launch firework"><span></span></button>
+      <p class="hint">Tap the little spark</p>
+      <div class="year-reveal" id="yearReveal">HAPPY NEW YEAR <strong>2027</strong></div>
+      <button class="gold-button hidden" id="toLetter">Continue →</button>
+    </section>
+
+    <section class="screen" id="screen2">
+      <div class="eyebrow">A FEW WORDS FROM THE HEART</div>
+      <h2 class="section-title">A letter for <em>you</em></h2>
+      <button class="envelope-wrap" id="envelope" aria-label="Open letter">
+        <span class="envelope-back"></span>
+        <span class="letter-paper"><span>With warm wishes</span></span>
+        <span class="envelope-front"></span>
+        <span class="envelope-flap"></span>
+      </button>
+      <p class="hint" id="letterHint">Tap the envelope to open</p>
+      <article class="letter hidden" id="letter">
+        <p>Dear Mehzabin,</p>
+        <p>A new year brings new dreams, new hopes and countless possibilities.</p>
+        <p>As 2027 begins, I wish you nothing but the best. May your days be filled with happiness, your dreams find their way to reality, and your heart always have reasons to smile.</p>
+        <p>তোমার সামনের দিনগুলো হোক আরও সুন্দর, প্রতিটি নতুন সকাল নিয়ে আসুক নতুন আনন্দ, আর জীবনের প্রতিটি পথে তুমি খুঁজে পাও শান্তি, সাফল্য ও অফুরন্ত ভালোবাসা।</p>
+        <p>No matter how this year unfolds, I hope life always treats you gently and gives you more beautiful moments than you ever imagined.</p>
+        <p>Keep shining, Mehzabin. You deserve all the beautiful things life has to offer.</p>
+        </article>
+      <button class="gold-button hidden" id="toBalloon">One more thing →</button>
+    </section>
+
+    <section class="screen" id="screen3">
+      <div class="eyebrow">A WISH, WRAPPED IN GOLD</div>
+      <h2 class="section-title">Make a little <em>wish</em></h2>
+      <div class="balloon-stage">
+        <button class="balloon" id="balloon" aria-label="Pop balloon"></button>
+      </div>
+      <p class="hint" id="balloonHint">Tap the balloon</p>
+      <div class="balloon-message hidden" id="balloonMessage">
+        <h2>Happy New Year,<br><em>Mehzabin!</em></h2>
+        <p>May this year bring you countless reasons to smile, beautiful surprises, and memories worth keeping.</p>
+      </div>
+      <button class="gold-button hidden" id="toFinal">The final wish →</button>
+    </section>
+
+    <section class="screen" id="screen4">
+      <div class="eyebrow">HERE'S TO EVERYTHING AHEAD</div>
+      <div class="final-firework">✦</div>
+      <h2 class="final-title">May your 2027<br>be <em>beautiful.</em></h2>
+      <p class="final-copy">May every new beginning lead you somewhere wonderful. Keep believing in your dreams, keep finding joy in little things, and never stop shining.</p>
+      <div class="signature">With best wishes,<br><strong>Mahim</strong></div>
+      <button class="gold-button" id="replay">Replay this moment ↻</button>
+      <p class="footer-note">A small moment, made to be remembered.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
